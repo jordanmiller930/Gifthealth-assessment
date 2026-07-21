@@ -1,0 +1,11 @@
+require_relative '../config/environment'
+
+input_source = ARGV[0] || $stdin
+
+begin
+  reports = ProcessPrescriptions.new(input_source).call
+  reports.each { |report| puts report.to_s }
+rescue => e
+  puts "Error processing prescriptions: #{e.message}"
+  exit 1
+end

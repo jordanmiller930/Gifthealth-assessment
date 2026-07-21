@@ -35,9 +35,3 @@ Nick: 0 fills $0 income
 bundle install
 bundle exec rspec
 ruby bin/process_prescriptions test_files/sample_input.txt
-
-## Assumptions
-- No spaces in patient/drug names
-- Events processed in order
-- Return events have prior filled events
-- Patients without created event produce no output
